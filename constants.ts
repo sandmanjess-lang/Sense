@@ -6,7 +6,7 @@ export const PERSONAS: PersonaData[] = [
     title: 'Producer',
     role: 'Producer',
     problem: 'Scattered systems and formats make it hard to track operations, inputs, advice, and data for productive analysis.',
-    description: 'Sense redefines farm management with a next-generation platform that unites your teams, data, and planning—while seamlessly embedding advisers and suppliers into your workflow. Collaboration happens in your space, under your control, unlocking smarter decisions and future-ready farming.\n\nInvite your trusted advisers and suppliers into the Sense ecosystem—where powerful, tailored features help them deliver more value to you. With Sense, collaboration becomes effortless, and everyone wins.',
+    description: 'Sense redefines farm management with a next-generation platform that unites your teams, data, and planning—while seamlessly embedding advisers and suppliers into your workflow. Collaboration happens in your space, under your control, unlocking smarter decisions and future-ready farming.\n\nService reports flow directly into your farm, ready for action in clear tables, maps, and graphs.\n\nInvite your trusted advisers and suppliers into the Sense ecosystem—where powerful, tailored features help them deliver more value to you. With Sense, collaboration becomes effortless, and everyone wins.',
     valueProp: 'Unifying systems and formats enables clear visibility of operations, timely inputs, advisor collaboration, and powerful analysis to drive productivity',
     features: [
       'Farm mapping tools',
